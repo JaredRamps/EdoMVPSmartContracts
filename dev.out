@@ -1,0 +1,33 @@
+
+  VITE v5.4.21  ready in 913 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.47.92.62:5173/
+  ➜  Network: http://172.20.32.1:5173/
+8:35:34 PM [vite] page reload src/types/index.ts
+8:35:40 PM [vite] hmr update /src/App.tsx, /src/index.css
+8:35:50 PM [vite] hmr update /src/index.css, /src/components/tabs/ComponentsTab.tsx
+8:36:02 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+8:36:27 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+8:42:41 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+2:51:49 PM [vite] page reload src/types/index.ts
+2:51:56 PM [vite] page reload src/types/index.ts
+2:52:23 PM [vite] hmr update /src/App.tsx, /src/index.css
+2:52:47 PM [vite] hmr update /src/App.tsx, /src/index.css
+2:53:28 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+2:53:53 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+2:54:46 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:08:56 PM [vite] page reload src/types/index.ts
+3:09:05 PM [vite] page reload src/types/index.ts
+3:09:10 PM [vite] page reload src/types/index.ts
+3:09:30 PM [vite] hmr update /src/index.css, /src/components/tabs/ComponentsTab.tsx, /src/components/tabs/TimeRulesTab.tsx
+3:10:01 PM [vite] hmr update /src/App.tsx, /src/index.css
+3:10:06 PM [vite] hmr update /src/App.tsx, /src/index.css
+3:11:26 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:12:17 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:12:30 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:13:30 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:13:35 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:13:40 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:25:30 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
+3:25:35 PM [vite] hmr update /src/components/tabs/TimeRulesTab.tsx, /src/index.css
